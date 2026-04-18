@@ -1,1 +1,1 @@
-const cowsay = require("cowsay"); console.log(cowsay.say({ text: "Hello from Node!" }));
+const http = require("http"); const cowsay = require("cowsay"); http.createServer((req, res) => { res.writeHead(200, {"Content-Type": "text/plain"}); res.end(cowsay.say({ text: "Hello from your Mac!" })); }).listen(3000, () => console.log("Server running at http://localhost:3000"));
